@@ -1,17 +1,27 @@
-# fitness
+# Flutter Diet App  
+Demo app that lets you choose from a variety of categories and food options.
+This project is inspired by Mahdi Nazmi's Flutter tutorial.  
+https://www.youtube.com/watch?v=D4nhaszNW4o
 
-A new Flutter project.
+Prerequisites  
+  
+- Flutter SDK (>= 3.x.x)
+- Dart (included with Flutter)
+- Android Studio / Xcode (for emulator or device deployment)
+- Git
+
+Verify Flutter setup:  
+bashflutter doctor
 
 ## Getting Started
+1. Clone the repository
+  bashgit clone https://github.com/kagdi-abbas/flutter_diet_app.git  
+  cd flutter_diet_app  
+2. Install dependencies  
+  bashflutter pub get  
+3. Run the app  
+  bashflutter run
+  
+## Dependencies
+ - flutter_svg
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
